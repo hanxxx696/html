@@ -1,0 +1,238 @@
+/* Gaya Umum */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Heading */
+h1 {
+  color: #007bff;
+  text-align: center;
+}
+
+h2 {
+  color: #444;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 5px;
+}
+
+/* List */
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+/* Tabel */
+table {
+  border-collapse: collapse;
+  width: 50%;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #999;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: #007bff;
+  color: white;
+}
+
+/* Form */
+form {
+  background-color: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  width: 300px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+input[type="submit"], input[type="reset"] {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+input[type="submit"]:hover, input[type="reset"]:hover {
+  background-color: #0056b3;
+}
+
+h2 {
+  border: 2px solid #007bff;
+  padding: 10px;
+  margin-top: 20px;
+  background-color: #eaf3ff;
+  text-align: center;
+  justify-content: center;
+}
+p {
+  padding: 8px;
+  margin-left: 10px;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #f8faff;
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.about-container img {
+  border-radius: 50%;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 15px;
+}
+
+.card {
+  text-align: center;
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: #fefefe;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out; /* 👈 efek transisi halus */
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  border-radius: 50%;
+  height: 80px;
+  width: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* Responsif Design */
+@media (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 80%;
+  }
+
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-container img {
+    width: 120px;
+    margin-bottom: 10px;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+img {
+  animation: float 3s ease-in-out infinite;
+}
+
+.card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.card:nth-child(2) {
+  animation-delay: 0.3s;
+}
+.card:nth-child(3) {
+  animation-delay: 0.5s;
+}
+.card:nth-child(4) {
+  animation-delay: 0.7s;
+}
+
+.about-container img {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h1 {
+  animation: slideIn 0.8s ease-in-out;
+}
+h2 {
+  animation: slideIn 0.8s ease-in-out;
+}
+
+#statusPesan {
+  margin-top: 10px;
+  font-weight: bold;
+  text-align: center;
+  transition: opacity 0.5s ease;
+}
+#statusPesan {
+  margin-top: 10px;
+  font-weight: bold;
+  text-align: center;
+  transition: opacity 0.5s ease;
+}
+#statusPesan {
+  margin-top: 10px;
+  font-weight: bold;
+  text-align: center;
+  transition: opacity 0.5s ease;
+}
+#statusPesan {
+  margin-top: 10px;
+  font-weight: bold;
+  text-align: center;
+  transition: opacity 0.5s ease;
+}
